@@ -1,6 +1,6 @@
 import { BuildInfo } from '@ezyostudio/capacitor-build-info';
 
-window.testEcho = () => {
-    const inputValue = document.getElementById("echoInput").value;
-    BuildInfo.echo({ value: inputValue })
-}
+window.showBuildInfo = async () => {
+  const info = await BuildInfo.get();
+  document.getElementById('result').textContent = JSON.stringify(info, null, 2);
+};

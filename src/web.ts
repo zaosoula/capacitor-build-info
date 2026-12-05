@@ -1,10 +1,15 @@
 import { WebPlugin } from '@capacitor/core';
 
-import type { BuildInfoPlugin } from './definitions';
+import type { BuildInfoPlugin, BuildInfoResult } from './definitions';
 
 export class BuildInfoWeb extends WebPlugin implements BuildInfoPlugin {
-  async echo(options: { value: string }): Promise<{ value: string }> {
-    console.log('ECHO', options);
-    return options;
+  async get(): Promise<BuildInfoResult> {
+    return {
+      debug: false,
+      simulator: false,
+      installSource: 'unknown',
+      version: '',
+      build: '',
+    };
   }
 }

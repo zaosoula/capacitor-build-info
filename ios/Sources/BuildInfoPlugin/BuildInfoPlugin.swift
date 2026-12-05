@@ -1,23 +1,18 @@
 import Foundation
 import Capacitor
 
-/**
- * Please read the Capacitor iOS Plugin Development Guide
- * here: https://capacitorjs.com/docs/plugins/ios
- */
 @objc(BuildInfoPlugin)
 public class BuildInfoPlugin: CAPPlugin, CAPBridgedPlugin {
     public let identifier = "BuildInfoPlugin"
     public let jsName = "BuildInfo"
     public let pluginMethods: [CAPPluginMethod] = [
-        CAPPluginMethod(name: "echo", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "get", returnType: CAPPluginReturnPromise)
     ]
     private let implementation = BuildInfo()
 
-    @objc func echo(_ call: CAPPluginCall) {
-        let value = call.getString("value") ?? ""
-        call.resolve([
-            "value": implementation.echo(value)
-        ])
+    @objc func get(_ call: CAPPluginCall) {
+        Task {
+            call.resolve(await implementation.get())
+        }
     }
 }

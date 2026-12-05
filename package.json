@@ -1,6 +1,6 @@
 {
   "name": "@ezyostudio/capacitor-build-info",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Tell a debug, developer, TestFlight, App Store or Play Store build apart at runtime",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
@@ -26,9 +26,16 @@
     "url": "https://github.com/ezyostudio/capacitor-build-info/issues"
   },
   "keywords": [
+    "app store",
     "capacitor",
+    "debug",
+    "environment",
+    "install source",
+    "native",
+    "ota",
+    "play store",
     "plugin",
-    "native"
+    "testflight"
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
@@ -47,10 +54,10 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@capacitor/android": "^9.0.0",
-    "@capacitor/core": "^9.0.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
     "@capacitor/docgen": "^0.3.1",
-    "@capacitor/ios": "^9.0.0",
+    "@capacitor/ios": "^8.0.0",
     "@ionic/eslint-config": "^0.5.0",
     "@ionic/prettier-config": "^4.0.0",
     "@ionic/swiftlint-config": "^2.0.0",
@@ -63,7 +70,7 @@
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
-    "@capacitor/core": ">=9.0.0"
+    "@capacitor/core": ">=8.0.0"
   },
   "prettier": "@ionic/prettier-config",
   "swiftlint": "@ionic/swiftlint-config",
