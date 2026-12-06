@@ -6,12 +6,13 @@
  * - `playstore`: installed by Google Play (production or a testing track).
  * - `developer`: built and installed from a developer machine (Xcode,
  *   `devicectl`, `cap run`, Android Studio, `adb install` of a debuggable APK),
- *   or running in a simulator or emulator.
+ *   or running in a simulator or emulator; on the web, a page served from
+ *   localhost or a private network address.
  * - `adhoc`: iOS ad-hoc distribution (a profile listing devices, not debuggable).
  * - `enterprise`: iOS in-house (enterprise) distribution.
  * - `sideload`: Android APK installed by hand, not debuggable.
  * - `other`: Android app installed by another store (see `installer`).
- * - `unknown`: the platform cannot tell (the web).
+ * - `unknown`: the platform cannot tell (a web page on a public host).
  */
 export type InstallSource =
   'appstore' | 'testflight' | 'playstore' | 'developer' | 'adhoc' | 'enterprise' | 'sideload' | 'other' | 'unknown';
@@ -22,7 +23,7 @@ export interface BuildInfoResult {
    *
    * iOS: the app was built with the `DEBUG` Swift flag (Xcode's Debug
    * configuration). Android: the app is debuggable (`FLAG_DEBUGGABLE`).
-   * Web: always `false`.
+   * Web: `true` when the page is served from localhost or a private network address.
    */
   debug: boolean;
   /** Running in the iOS simulator or an Android emulator. */
