@@ -43,10 +43,26 @@ This template is integrated with ESLint, Prettier, and SwiftLint. Using these to
 
 ## Publishing
 
-There is a `prepublishOnly` hook in `package.json` which prepares the plugin before publishing, so all you need to do is run:
+Releases are published from GitHub Actions only (`.github/workflows/release.yml`), through npm trusted
+publishing: no npm token exists anywhere, and every version carries provenance. To release:
 
 ```shell
-npm publish
+npm version patch   # or minor / major: bumps package.json, commits, tags vX.Y.Z
+git push --follow-tags
 ```
+
+The tag runs the full CI (web, Android, iOS), checks that the tag matches `package.json`, publishes to npm
+and creates the GitHub release with generated notes.
+
+`npm publish` from a laptop is refused by `prepublishOnly`. The one exception is the very first version,
+since npm only lets you set a trusted publisher on a package that exists:
+
+```shell
+ALLOW_LOCAL_PUBLISH=1 npm publish --provenance=false
+```
+
+Then on npmjs.com, in the package's settings: add the trusted publisher (GitHub Actions, repository
+`ezyostudio/capacitor-build-info`, workflow `release.yml`, environment `npm-publish`), require two-factor
+authentication and disallow tokens.
 
 > **Note**: The [`files`](https://docs.npmjs.com/cli/v7/configuring-npm/package-json#files) array in `package.json` specifies which files get published. If you rename files/directories or add files elsewhere, you may need to update it.

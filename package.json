@@ -14,7 +14,9 @@
     "ios/Sources",
     "ios/Tests",
     "Package.swift",
-    "EzyostudioCapacitorBuildInfo.podspec"
+    "EzyostudioCapacitorBuildInfo.podspec",
+    "LICENSE",
+    "SECURITY.md"
   ],
   "author": "Ezyo Studio",
   "license": "MIT",
@@ -51,7 +53,7 @@
     "build": "npm run clean && npm run docgen && tsc && rollup -c rollup.config.mjs",
     "clean": "rimraf ./dist",
     "watch": "tsc --watch",
-    "prepublishOnly": "npm run build",
+    "prepublishOnly": "node -e \"if(!process.env.GITHUB_ACTIONS&&!process.env.ALLOW_LOCAL_PUBLISH){console.error('Publish from GitHub Actions: push a vX.Y.Z tag.');process.exit(1)}\" && npm run build",
     "test": "npm run build && node --test test/*.test.mjs"
   },
   "devDependencies": {
@@ -82,5 +84,9 @@
     "android": {
       "src": "android"
     }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }
