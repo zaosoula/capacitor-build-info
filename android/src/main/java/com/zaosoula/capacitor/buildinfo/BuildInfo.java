@@ -1,4 +1,4 @@
-package com.ezyostudio.capacitor.buildinfo;
+package com.zaosoula.capacitor.buildinfo;
 
 import android.content.Context;
 import android.content.pm.ApplicationInfo;

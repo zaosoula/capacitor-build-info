@@ -1,7 +1,7 @@
 # Security
 
 Report a vulnerability privately through GitHub: **Security › Report a vulnerability** on
-https://github.com/ezyostudio/capacitor-build-info. Please do not open a public issue.
+https://github.com/zaosoula/capacitor-build-info. Please do not open a public issue.
 
 Only the latest published version receives fixes.
 

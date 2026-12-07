@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@capacitor/core": "^8.0.0",
-    "@ezyostudio/capacitor-build-info": "file:..",
+    "@zaosoula/capacitor-build-info": "file:..",
     "@capacitor/ios": "^8.0.0",
     "@capacitor/android": "^8.0.0"
   },

@@ -62,7 +62,7 @@ ALLOW_LOCAL_PUBLISH=1 npm publish --provenance=false
 ```
 
 Then on npmjs.com, in the package's settings: add the trusted publisher (GitHub Actions, repository
-`ezyostudio/capacitor-build-info`, workflow `release.yml`, environment `npm-publish`), require two-factor
+`zaosoula/capacitor-build-info`, workflow `release.yml`, environment `npm-publish`), require two-factor
 authentication and disallow tokens.
 
 > **Note**: The [`files`](https://docs.npmjs.com/cli/v7/configuring-npm/package-json#files) array in `package.json` specifies which files get published. If you rename files/directories or add files elsewhere, you may need to update it.

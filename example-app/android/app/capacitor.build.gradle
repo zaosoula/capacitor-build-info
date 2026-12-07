@@ -8,7 +8,7 @@ android {
 }
 
 dependencies {
-    implementation project(':ezyostudio-capacitor-build-info')
+    implementation project(':zaosoula-capacitor-build-info')
 
 }
 

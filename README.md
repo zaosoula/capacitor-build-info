@@ -1,9 +1,9 @@
-# @ezyostudio/capacitor-build-info
+# @zaosoula/capacitor-build-info
 
 Tell a debug, developer, TestFlight, App Store or Play Store build apart at runtime, in one call.
 
 ```ts
-import { BuildInfo } from '@ezyostudio/capacitor-build-info';
+import { BuildInfo } from '@zaosoula/capacitor-build-info';
 
 const info = await BuildInfo.get();
 // { debug: true, simulator: false, installSource: 'developer', version: '2.0.0', build: '1' }
@@ -57,13 +57,13 @@ contact Apple), stores nothing, asks for no permission and has no runtime depend
 To use npm
 
 ```bash
-npm install @ezyostudio/capacitor-build-info
+npm install @zaosoula/capacitor-build-info
 ```
 
 To use yarn
 
 ```bash
-yarn add @ezyostudio/capacitor-build-info
+yarn add @zaosoula/capacitor-build-info
 ```
 
 Sync native files

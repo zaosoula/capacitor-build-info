@@ -1,4 +1,4 @@
-package com.ezyostudio.capacitor.buildinfo;
+package com.zaosoula.capacitor.buildinfo;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;

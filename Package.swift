@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "EzyostudioCapacitorBuildInfo",
+    name: "ZaosoulaCapacitorBuildInfo",
     platforms: [.iOS(.v15)],
     products: [
         .library(
-            name: "EzyostudioCapacitorBuildInfo",
+            name: "ZaosoulaCapacitorBuildInfo",
             targets: ["BuildInfoPlugin"])
     ],
     dependencies: [

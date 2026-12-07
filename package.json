@@ -1,5 +1,5 @@
 {
-  "name": "@ezyostudio/capacitor-build-info",
+  "name": "@zaosoula/capacitor-build-info",
   "version": "0.1.0",
   "description": "Tell a debug, developer, TestFlight, App Store or Play Store build apart at runtime",
   "main": "dist/plugin.cjs.js",
@@ -14,18 +14,18 @@
     "ios/Sources",
     "ios/Tests",
     "Package.swift",
-    "EzyostudioCapacitorBuildInfo.podspec",
+    "ZaosoulaCapacitorBuildInfo.podspec",
     "LICENSE",
     "SECURITY.md"
   ],
-  "author": "Ezyo Studio",
+  "author": "Zao Soula",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ezyostudio/capacitor-build-info.git"
+    "url": "git+https://github.com/zaosoula/capacitor-build-info.git"
   },
   "bugs": {
-    "url": "https://github.com/ezyostudio/capacitor-build-info/issues"
+    "url": "https://github.com/zaosoula/capacitor-build-info/issues"
   },
   "keywords": [
     "app store",
@@ -41,7 +41,7 @@
   ],
   "scripts": {
     "verify": "npm run verify:ios && npm run verify:android && npm run verify:web",
-    "verify:ios": "xcodebuild -scheme EzyostudioCapacitorBuildInfo -destination generic/platform=iOS",
+    "verify:ios": "xcodebuild -scheme ZaosoulaCapacitorBuildInfo -destination generic/platform=iOS",
     "verify:android": "cd android && ./gradlew clean build test && cd ..",
     "verify:web": "npm run build",
     "lint": "npm run eslint && npm run prettier -- --check && npm run swiftlint -- lint",

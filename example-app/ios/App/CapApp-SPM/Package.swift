@@ -12,14 +12,14 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "capacitor-ios", path: "../../../node_modules/@capacitor/ios"),
-        .package(name: "EzyostudioCapacitorBuildInfo", path: "../../../..")
+        .package(name: "ZaosoulaCapacitorBuildInfo", path: "../../../..")
     ],
     targets: [
         .target(
             name: "CapApp-SPM",
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor-ios"),
-                .product(name: "EzyostudioCapacitorBuildInfo", package: "EzyostudioCapacitorBuildInfo")
+                .product(name: "ZaosoulaCapacitorBuildInfo", package: "ZaosoulaCapacitorBuildInfo")
             ]
         )
     ]

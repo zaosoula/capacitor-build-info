@@ -1,4 +1,4 @@
-import { BuildInfo } from '@ezyostudio/capacitor-build-info';
+import { BuildInfo } from '@zaosoula/capacitor-build-info';
 
 window.showBuildInfo = async () => {
   const info = await BuildInfo.get();

@@ -49,4 +49,4 @@ jobs:
       - name: Unit tests on the first available iPhone simulator
         run: |
           id=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | startswith("iPhone"))][0].udid')
-          xcodebuild test -scheme EzyostudioCapacitorBuildInfo -destination "id=$id"
+          xcodebuild test -scheme ZaosoulaCapacitorBuildInfo -destination "id=$id"
